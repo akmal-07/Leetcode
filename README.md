@@ -61,6 +61,7 @@ A collection of LeetCode questions that I solved
 | [0268-missing-number](https://github.com/akmal-07/Leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/akmal-07/Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/akmal-07/Leetcode/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/akmal-07/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akmal-07/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2769-find-the-maximum-achievable-number](https://github.com/akmal-07/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/akmal-07/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions that I solved
 | ------- |
 | [0268-missing-number](https://github.com/akmal-07/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/akmal-07/Leetcode/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/akmal-07/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [2351-first-letter-to-appear-twice](https://github.com/akmal-07/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 ## Two Pointers
 |  |
@@ -114,6 +116,7 @@ A collection of LeetCode questions that I solved
 | [0021-merge-two-sorted-lists](https://github.com/akmal-07/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/akmal-07/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0342-power-of-four](https://github.com/akmal-07/Leetcode/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/akmal-07/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Quicksort
 |  |
 | ------- |
